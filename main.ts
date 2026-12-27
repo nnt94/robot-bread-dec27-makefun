@@ -127,81 +127,85 @@ rect(360, 946, 544, 962, WOOD);
 // ---- robot body (tiny, earnest) ----
 const CX = 452;
 // legs tiptoe on stool
-line(CX - 52, 812, CX - 66, 884, 34, TEAL_D); line(CX + 52, 812, CX + 70, 884, 34, TEAL_D);
+line(CX - 52, 768, CX - 66, 884, 34, TEAL_D); line(CX + 52, 768, CX + 70, 884, 34, TEAL_D);
 ellipse(CX - 72, 890, 44, 16, RED); ellipse(CX + 78, 890, 44, 16, RED);
 // body
-rrect(CX - 118, 612, CX + 118, 830, 52, TEAL);
-rrect(CX - 118, 612, CX + 118, 830, 52, TEAL);
-ellipse(CX - 70, 660, 42, 60, MINT, 0.55);
+rrect(CX - 118, 520, CX + 118, 786, 52, TEAL);
+ellipse(CX - 70, 568, 42, 60, MINT, 0.55);
 // apron with flour handprints
-poly([[CX - 82, 668], [CX + 82, 668], [CX + 96, 826], [CX - 96, 826]], CREAM);
-rect(CX - 82, 668, CX + 82, 690, RED);
-ellipse(CX - 34, 742, 20, 24, WHITE); ellipse(CX + 40, 776, 17, 20, WHITE);
+poly([[CX - 82, 600], [CX + 82, 600], [CX + 96, 782], [CX - 96, 782]], CREAM);
+rect(CX - 82, 600, CX + 82, 622, RED);
+ellipse(CX - 34, 690, 20, 24, WHITE); ellipse(CX + 40, 724, 17, 20, WHITE);
 for (let i = 0; i < 5; i++) {
-  ellipse(CX - 52 + i * 10, 714 - Math.abs(i - 2) * 4, 5, 9, WHITE);
-  ellipse(CX + 24 + i * 9, 750 - Math.abs(i - 2) * 3, 4, 8, WHITE);
+  ellipse(CX - 52 + i * 10, 662 - Math.abs(i - 2) * 4, 5, 9, WHITE);
+  ellipse(CX + 24 + i * 9, 698 - Math.abs(i - 2) * 3, 4, 8, WHITE);
 }
-ellipse(CX + 6, 706, 15, 15, GOLD); ring(CX + 6, 706, 15, 15, 5, CRUST_D); // badge button
-// arms raised high, presenting the tray like a trophy
-line(CX - 104, 650, CX - 196, 492, 40, TEAL_D);
-line(CX + 104, 650, CX + 200, 492, 40, TEAL_D);
-ellipse(CX - 200, 484, 30, 30, STEEL); ellipse(CX + 204, 484, 30, 30, STEEL);
+ellipse(CX + 6, 642, 15, 15, GOLD); ring(CX + 6, 642, 15, 15, 5, CRUST_D); // badge button
+// flour handprint on the apron hem that shows below the tray
+ellipse(CX - 44, 744, 18, 21, WHITE);
+for (let i = 0; i < 5; i++) ellipse(CX - 60 + i * 9, 718 - Math.abs(i - 2) * 3, 4, 8, WHITE);
+ellipse(CX + 52, 756, 26, 12, WHITE, 0.9);
+// arms stretched forward, presenting the tray to the viewer
+line(CX - 104, 572, CX - 238, 690, 40, TEAL_D);
+line(CX + 104, 572, CX + 242, 690, 40, TEAL_D);
+ellipse(CX - 242, 694, 30, 30, STEEL); ellipse(CX + 246, 694, 30, 30, STEEL);
 for (let i = 0; i < 3; i++) {
-  line(CX - 216 + i * 16, 466, CX - 224 + i * 18, 436, 11, GREY);
-  line(CX + 188 + i * 16, 466, CX + 180 + i * 18, 436, 11, GREY);
+  line(CX - 258 + i * 16, 676, CX - 268 + i * 18, 648, 11, GREY);
+  line(CX + 230 + i * 16, 676, CX + 220 + i * 18, 648, 11, GREY);
 }
 // head
-rrect(CX - 128, 398, CX + 128, 622, 64, STEEL);
-rrect(CX - 104, 424, CX + 104, 596, 52, [44, 52, 66]);
+rrect(CX - 128, 292, CX + 128, 526, 64, STEEL);
+rrect(CX - 104, 318, CX + 104, 500, 52, [44, 52, 66]);
 // ears / antenna
-ellipse(CX - 136, 512, 20, 34, RED); ellipse(CX + 136, 512, 20, 34, RED);
-line(CX, 398, CX + 34, 330, 10, GREY); ellipse(CX + 40, 322, 17, 17, GOLD);
+ellipse(CX - 136, 410, 20, 34, RED); ellipse(CX + 136, 410, 20, 34, RED);
+line(CX - 110, 316, CX - 168, 262, 10, GREY); ellipse(CX - 176, 254, 17, 17, GOLD);
 // proud closed happy eyes (upward arcs), big smile, rosy cheeks
-curve([CX - 78, 512], [CX - 48, 478], [CX - 18, 512], 13, [140, 240, 220]);
-curve([CX + 18, 512], [CX + 48, 478], [CX + 78, 512], 13, [140, 240, 220]);
-curve([CX - 40, 540], [CX, 586], [CX + 40, 540], 13, [140, 240, 220]);
-ellipse(CX - 76, 548, 22, 14, PINK, 0.85); ellipse(CX + 76, 548, 22, 14, PINK, 0.85);
+curve([CX - 78, 412], [CX - 48, 378], [CX - 18, 412], 13, [140, 240, 220]);
+curve([CX + 18, 412], [CX + 48, 378], [CX + 78, 412], 13, [140, 240, 220]);
+curve([CX - 40, 440], [CX, 486], [CX + 40, 440], 13, [140, 240, 220]);
+ellipse(CX - 76, 448, 22, 14, PINK, 0.85); ellipse(CX + 76, 448, 22, 14, PINK, 0.85);
 // flour dusted all over face and head
-ellipse(CX - 88, 452, 34, 20, WHITE, 0.95); ellipse(CX + 92, 470, 28, 17, WHITE, 0.9);
-ellipse(CX - 20, 430, 40, 16, WHITE, 0.85); ellipse(CX + 30, 590, 36, 15, WHITE, 0.8);
-ellipse(CX - 112, 580, 22, 26, WHITE, 0.85);
+ellipse(CX - 88, 350, 34, 20, WHITE, 0.95); ellipse(CX + 92, 368, 28, 17, WHITE, 0.9);
+ellipse(CX - 20, 330, 40, 16, WHITE, 0.85); ellipse(CX + 30, 492, 36, 15, WHITE, 0.8);
+ellipse(CX - 112, 478, 22, 26, WHITE, 0.85);
 for (let i = 0; i < 60; i++)
-  ellipse(CX - 130 + rnd() * 260, 396 + rnd() * 230, 2 + rnd() * 5, 2 + rnd() * 4, WHITE, 0.75);
+  ellipse(CX - 130 + rnd() * 260, 296 + rnd() * 220, 2 + rnd() * 5, 2 + rnd() * 4, WHITE, 0.75);
 // oversized flopped chef hat
-ellipse(CX - 66, 392, 86, 62, WHITE); ellipse(CX + 62, 384, 92, 70, WHITE);
-ellipse(CX, 352, 104, 76, WHITE);
-ellipse(CX + 128, 420, 58, 40, WHITE); // flop drooping right
-rrect(CX - 118, 396, CX + 118, 448, 20, [238, 232, 220]);
-rect(CX - 118, 432, CX + 118, 448, [214, 204, 188]);
-ellipse(CX - 40, 340, 34, 20, [238, 232, 220]); ellipse(CX + 70, 330, 28, 17, [238, 232, 220]);
-ellipse(CX + 150, 448, 16, 22, WHITE); // flour blob dripping off flop
+ellipse(CX - 66, 286, 86, 62, WHITE); ellipse(CX + 62, 278, 92, 70, WHITE);
+ellipse(CX, 246, 104, 76, WHITE);
+ellipse(CX + 128, 314, 58, 40, WHITE); // flop drooping right
+rrect(CX - 118, 290, CX + 118, 342, 20, [238, 232, 220]);
+rect(CX - 118, 326, CX + 118, 342, [214, 204, 188]);
+ellipse(CX - 40, 234, 34, 20, [238, 232, 220]); ellipse(CX + 70, 224, 28, 17, [238, 232, 220]);
+ellipse(CX + 150, 348, 16, 22, WHITE); // flour blob dripping off flop
 
-// ---- tray + hilariously lopsided sourdough, held high ----
-ellipse(CX + 6, 470, 252, 30, GREY); ellipse(CX + 6, 460, 252, 30, STEEL);
-ellipse(CX + 6, 456, 226, 24, [226, 234, 242]);
+// ---- tray + hilariously lopsided sourdough, presented at chest height ----
+ellipse(CX + 6, 700, 252, 30, GREY); ellipse(CX + 6, 690, 252, 30, STEEL);
+ellipse(CX + 6, 686, 226, 24, [226, 234, 242]);
 // loaf: giant bubble dome on the left, sad flat slope on the right
-ellipse(CX - 96, 356, 138, 112, CRUST);          // huge left dome
-ellipse(CX + 92, 420, 128, 52, CRUST);           // flat right tail
-poly([[CX - 210, 452], [CX - 190, 330], [CX - 40, 262], [CX + 60, 356], [CX + 210, 428], [CX + 216, 452]], CRUST);
-ellipse(CX - 120, 318, 84, 58, [222, 146, 66]);  // baked highlight
-ellipse(CX + 120, 428, 66, 26, [222, 146, 66]);
-// ear flap peeling off the dome
-poly([[CX - 30, 268], [CX + 66, 300], [CX + 30, 348], [CX - 44, 322]], CRUST_D);
-poly([[CX - 22, 282], [CX + 48, 304], [CX + 24, 336], [CX - 34, 316]], CRUMB);
+ellipse(CX - 96, 586, 138, 104, CRUST);          // huge left dome
+ellipse(CX + 92, 648, 128, 48, CRUST);           // flat right tail
+poly([[CX - 210, 682], [CX - 190, 562], [CX - 40, 498], [CX + 60, 586], [CX + 210, 656], [CX + 216, 682]], CRUST);
+ellipse(CX - 120, 550, 84, 54, [222, 146, 66]);  // baked highlight
+ellipse(CX + 120, 654, 66, 24, [222, 146, 66]);
+curve([CX - 206, 676], [CX, 700], [CX + 212, 676], 10, CRUST_D); // dark baked base
+// ear: a thin curved flap peeling off the dome
+curve([CX - 30, 514], [CX + 26, 492], [CX + 62, 534], 16, CRUST_D);
+curve([CX - 24, 522], [CX + 24, 504], [CX + 52, 536], 8, CRUMB);
 // scoring slashes
-curve([CX - 176, 356], [CX - 128, 322], [CX - 76, 344], 15, CRUMB);
-curve([CX - 150, 404], [CX - 104, 376], [CX - 58, 394], 13, CRUMB);
-curve([CX + 66, 420], [CX + 116, 402], [CX + 164, 418], 11, CRUMB);
+curve([CX - 176, 586], [CX - 128, 552], [CX - 76, 574], 15, CRUMB);
+curve([CX - 150, 632], [CX - 104, 606], [CX - 58, 622], 13, CRUMB);
+curve([CX + 66, 646], [CX + 116, 630], [CX + 164, 644], 11, CRUMB);
 // flour dusting on crust
 for (let i = 0; i < 40; i++)
-  ellipse(CX - 200 + rnd() * 400, 280 + rnd() * 160, 3 + rnd() * 7, 2 + rnd() * 4, WHITE, 0.55);
-// steam curls, one heart-shaped puff
-curve([CX - 140, 238], [CX - 176, 186], [CX - 132, 138], 13, WHITE, 0.9);
-curve([CX + 96, 356], [CX + 64, 308], [CX + 104, 264], 11, WHITE, 0.85);
-ellipse(CX - 18, 196, 26, 24, WHITE, 0.95); ellipse(CX + 24, 196, 26, 24, WHITE, 0.95);
-poly([[CX - 40, 206], [CX + 46, 206], [CX + 3, 258]], WHITE);
+  ellipse(CX - 200 + rnd() * 400, 514 + rnd() * 150, 3 + rnd() * 7, 2 + rnd() * 4, WHITE, 0.55);
+// steam curls beside the loaf, one heart-shaped puff
+curve([CX - 252, 560], [CX - 286, 508], [CX - 244, 462], 13, WHITE, 0.9);
+curve([CX + 256, 596], [CX + 226, 548], [CX + 262, 504], 11, WHITE, 0.85);
+ellipse(CX + 272, 448, 22, 20, WHITE, 0.95); ellipse(CX + 308, 448, 22, 20, WHITE, 0.95);
+poly([[CX + 254, 456], [CX + 326, 456], [CX + 290, 502]], WHITE);
 // sparkles of pride around loaf
-for (const [sx, sy, s] of [[CX - 268, 300, 20], [CX + 272, 330, 17], [CX + 238, 196, 14], [CX - 238, 170, 13]] as const) {
+for (const [sx, sy, s] of [[CX - 296, 620, 20], [CX + 300, 530, 17], [CX - 272, 478, 14], [CX + 304, 676, 13]] as const) {
   poly([[sx, sy - s], [sx + s * 0.28, sy - s * 0.28], [sx + s, sy], [sx + s * 0.28, sy + s * 0.28],
         [sx, sy + s], [sx - s * 0.28, sy + s * 0.28], [sx - s, sy], [sx - s * 0.28, sy - s * 0.28]], GOLD);
 }
